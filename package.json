@@ -1,5 +1,5 @@
 {
-  "name": "grad-trip-2026",
+  "name": "happy-travel",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -21,6 +21,5 @@
     "postcss": "^8.4.36",
     "tailwindcss": "^3.4.4",
     "vite": "^5.4.1"
-  },
-  "homepage": "https://Bercheng845.github.io/grad-trip-2026"
+  }
 }
